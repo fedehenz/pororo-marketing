@@ -14,7 +14,7 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="Pororó Marketing">
 <meta property="og:title" content="Pororó Marketing · Hacemos que tu marca explote">
-<meta property="og:description" content="Marketing que se mide en ventas. Redes, anuncios, email y WhatsApp, desde Mendoza para Argentina y EE.UU.">
+<meta property="og:description" content="Marketing que se mide en ventas. Redes, anuncios, email y WhatsApp, desde Mendoza para todo el país.">
 <meta property="og:url" content="https://pororo.com.ar/">
 <meta property="og:image" content="https://pororo.com.ar/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -74,7 +74,7 @@ ul.check li{padding-left:26px;position:relative}ul.check li::before{content:"";p
  .nav.open .links a{padding:14px 0;border-bottom:1px solid var(--linea);font-size:17px}}
 @media (max-width:420px){.nav .cta .btn-p{display:none}}
 </style>
-<div class="top"><div class="wrap"><span>Desde Mendoza para Argentina y Estados Unidos</span><a href="#contacto" data-wa data-track="whatsapp_click" data-where="barra">Consultanos por WhatsApp</a></div></div>
+<div class="top"><div class="wrap"><span>Agencia de marketing digital en Mendoza, para todo el país</span><a href="#contacto" data-wa data-track="whatsapp_click" data-where="barra">Consultanos por WhatsApp</a></div></div>
 <header class="nav" id="nav">
  <div class="wrap">
   <a class="logo" href="#inicio" aria-label="Pororó Marketing, inicio"><img src="img/logo.svg" alt="Pororó Marketing" width="150" height="51"></a>
@@ -150,7 +150,7 @@ ul.check li{padding-left:26px;position:relative}ul.check li::before{content:"";p
   <h2 class="h2">¿Qué es Pororó?</h2>
   <p class="lead">Una agencia chica de marketing digital con base en Mendoza. Trabajamos como parte de tu equipo: entendemos tu negocio, hacemos todo el marketing y cada mes te mostramos cuánto vendiste. Hablamos de ventas, no de likes.</p>
   <p style="font-weight:600;font-size:14px;color:var(--suave);margin-top:10px">Trabajamos con</p>
-  <div class="chips"><span>Desarrolladoras e inmobiliarias</span><span>Concesionarias</span><span>Bodegas boutique</span><span>Energía solar y aberturas</span><span>Tiendas online</span><span>Proveedores B2B</span><span>Negocios hispanos en EE.UU.</span><span>Profesionales independientes</span></div>
+  <div class="chips"><span>Desarrolladoras e inmobiliarias</span><span>Concesionarias</span><span>Bodegas boutique</span><span>Energía solar y aberturas</span><span>Tiendas online</span><span>Proveedores B2B</span><span>Profesionales independientes</span></div>
  </div>
 </section>
 
@@ -211,49 +211,61 @@ ul.check li{padding-left:26px;position:relative}ul.check li::before{content:"";p
 </section>
 
 <style>
+.incl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-16px 0 32px}
+.incl span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--manteca);font-weight:600;font-size:14px}
+.incl span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--maiz);border:2px solid var(--tinta)}
 .plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));align-items:stretch}
 .plan{background:var(--blanco);border:1px solid var(--linea);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px}
 .plan.hot{border:2px solid var(--tinta);box-shadow:6px 6px 0 var(--maiz)}
 .plan.dark{background:var(--tinta);color:var(--crema);border-color:var(--tinta)}
-.plan .kind{font-size:13px;font-weight:600;color:var(--suave)}.plan.dark .kind,.plan.dark p,.plan.dark ul.check{color:#E8DCC7}
+.plan .top-row{display:flex;justify-content:space-between;gap:8px;align-items:center;min-height:26px}.plan .top-row .tag{white-space:nowrap;flex:none}
+.plan .kind{font-size:13px;font-weight:600;color:var(--suave)}.plan.dark .kind,.plan.dark .desc,.plan.dark .per{color:#E8DCC7}
 .plan h3{font-size:30px}.plan.dark h3{color:var(--maiz)}
-.plan>p{color:var(--suave)}
-.plan .price{font:800 40px/1.1 var(--d);white-space:nowrap;color:var(--tinta)}.plan.dark .price{color:var(--crema)}.price small{font:400 15px 'DM Sans',sans-serif;color:var(--suave)}.plan.dark .price small{color:#E8DCC7}
-.plan ul.check{border-top:1px solid var(--linea);padding-top:16px}.plan.dark ul.check{border-color:#3a3128}
-.plan.dark ul.check li::before{border-color:var(--crema)}
-.plan .top-row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.plan .desc{color:var(--suave)}
+.plan .price{font:800 40px/1.1 var(--d);white-space:nowrap;color:var(--tinta)}.plan.dark .price{color:var(--crema)}
+.plan .per{font:400 15px 'DM Sans',sans-serif;color:var(--suave)}
+.plan .btns{display:grid;gap:8px}
+.plan .wa{font-weight:600;font-size:15px;text-align:center;padding:8px 0}.plan.dark .wa{color:var(--maiz)}
+.spec{margin:6px 0 0;border-top:1px solid var(--linea);display:grid}
+.plan.dark .spec{border-color:#3a3128}
+.spec div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:11px 0;border-bottom:1px solid var(--linea);font-size:15px}
+.plan.dark .spec div{border-color:#3a3128}
+.spec dt{font-weight:700}.spec dd{margin:0;color:var(--suave)}.plan.dark .spec dd{color:#E8DCC7}
+.spec dd.no{opacity:.55}
 .addon{margin-top:20px;background:var(--manteca);border-radius:24px;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
 .addon>div{display:flex;gap:18px;align-items:center;flex:1 1 480px}
 .addon p{color:#4d4236}
 .note{text-align:center;font-size:14px;color:var(--suave);margin-top:18px}
-.custom{margin-top:56px}.custom h3.t{text-align:center;font-size:32px;margin-bottom:24px}
+.custom{margin-top:56px}.custom h3.t{text-align:center;font-size:32px;margin-bottom:10px}
+.custom>p{text-align:center;color:var(--suave);margin-bottom:24px}
 .custom .card{padding:30px;display:flex;flex-direction:column;gap:14px}
 .custom .card .btn{align-self:flex-start;margin-top:auto}
 </style>
 <section class="band" id="planes">
  <div class="wrap">
-  <div class="center"><p class="eyebrow">Planes</p><h2 class="h2">Del grano al pororó.</h2><p class="lead">Elegí por dónde arrancar. Todos los planes incluyen estrategia, informe mensual de resultados y una reunión por mes para revisar los números.</p></div>
+  <div class="center"><p class="eyebrow">Planes</p><h2 class="h2">Del grano al pororó.</h2><p class="lead">Elegí cómo arrancar. Precios por mes, en pesos; la inversión en anuncios y los mensajes de WhatsApp se pagan aparte, directo a cada plataforma.</p></div>
+  <div class="incl" aria-label="Todos los planes incluyen"><span>Estrategia y calendario mensual</span><span>Diseño y textos con tu marca</span><span>Informe de resultados</span><span>Reunión mensual</span></div>
   <div class="plans">
    <article class="plan">
-    <p class="kind">Redes + anuncios</p><h3>Grano</h3>
-    <p>Para marcas que quieren estar bien en redes y empezar a vender con anuncios.</p>
-    <p class="price">USD 450 <small>por mes</small></p>
-    <a class="btn" href="#contacto" data-plan="Grano" data-track="plan_click" data-where="grano">Empezar con Grano</a>
-    <ul class="check"><li>12 publicaciones por mes en Instagram y Facebook: 8 posts o carruseles y 4 reels</li><li>Historias semanales</li><li>Campañas en Meta Ads y Google Ads</li><li>Informe y reunión mensual</li></ul>
+    <div class="top-row"><p class="kind">Redes + anuncios</p></div><h3>Grano</h3>
+    <p class="desc">Para marcas que quieren estar bien en redes y empezar a vender con anuncios.</p>
+    <p class="price">$450.000 <span class="per">por mes</span></p>
+    <div class="btns"><a class="btn" href="#contacto" data-plan="Grano" data-track="plan_click" data-where="grano">Empezar con Grano</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_grano">Consultar por WhatsApp</a></div>
+    <dl class="spec"><div><dt>Redes</dt><dd>Instagram y Facebook</dd></div><div><dt>Publicaciones</dt><dd>12 por mes: 8 posts o carruseles y 4 reels</dd></div><div><dt>Historias</dt><dd>3 por semana</dd></div><div><dt>Anuncios</dt><dd>Campañas en Meta Ads y Google Ads</dd></div><div><dt>Email</dt><dd class="no">No incluye</dd></div><div><dt>WhatsApp</dt><dd>Adicional</dd></div></dl>
    </article>
    <article class="plan hot">
-    <div class="top-row"><p class="kind">Redes + anuncios + email</p><span class="tag" style="background:var(--maiz)">Ideal e-commerce</span></div><h3>Calor</h3>
-    <p>Para tiendas online y marcas que quieren venderle más a quien ya las conoce.</p>
-    <p class="price">USD 750 <small>por mes</small></p>
-    <a class="btn btn-p" href="#contacto" data-plan="Calor" data-track="plan_click" data-where="calor">Quiero Calor</a>
-    <ul class="check"><li>Todo lo de Grano, con 16 publicaciones por mes</li><li>4 envíos de email por mes: novedades, promos y lanzamientos</li><li>Automatizaciones: bienvenida, carrito abandonado y recompra</li><li>Plantillas de email con tu marca</li></ul>
+    <div class="top-row"><p class="kind">Redes + anuncios + email</p><span class="tag" style="background:var(--maiz)">Ideal tiendas online</span></div><h3>Calor</h3>
+    <p class="desc">Para tiendas online y marcas que quieren venderle más a quien ya las conoce.</p>
+    <p class="price">$750.000 <span class="per">por mes</span></p>
+    <div class="btns"><a class="btn btn-p" href="#contacto" data-plan="Calor" data-track="plan_click" data-where="calor">Empezar con Calor</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_calor">Consultar por WhatsApp</a></div>
+    <dl class="spec"><div><dt>Redes</dt><dd>Instagram y Facebook</dd></div><div><dt>Publicaciones</dt><dd>16 por mes: 10 posts o carruseles y 6 reels</dd></div><div><dt>Historias</dt><dd>4 por semana</dd></div><div><dt>Anuncios</dt><dd>Campañas en Meta Ads y Google Ads</dd></div><div><dt>Email</dt><dd>4 envíos por mes y automatizaciones: bienvenida, carrito abandonado y recompra</dd></div><div><dt>WhatsApp</dt><dd>Adicional</dd></div></dl>
    </article>
    <article class="plan dark">
-    <p class="kind">Redes + anuncios + WhatsApp</p><h3>Pororó</h3>
-    <p>Para negocios que venden por WhatsApp y quieren hacerlo en serio, con la herramienta oficial.</p>
-    <p class="price">A medida</p>
-    <a class="btn" href="#contacto" data-plan="Pororó" data-track="plan_click" data-where="pororo" style="background:var(--crema);border-color:var(--crema)">Consultá</a>
-    <ul class="check"><li>Todo lo de Grano</li><li>WhatsApp Business API oficial, con número verificado</li><li>Envíos masivos de campañas y recordatorios</li><li>Respuestas automáticas y derivación a tu equipo</li></ul>
+    <div class="top-row"><p class="kind">Redes + anuncios + WhatsApp</p></div><h3>Pororó</h3>
+    <p class="desc">Para negocios que venden por WhatsApp y quieren hacerlo en serio, con la herramienta oficial.</p>
+    <p class="price">A cotizar</p>
+    <div class="btns"><a class="btn" href="#contacto" data-plan="Pororó" data-track="plan_click" data-where="pororo" style="background:var(--crema);border-color:var(--crema)">Pedí tu cotización</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_pororo">Consultar por WhatsApp</a></div>
+    <dl class="spec"><div><dt>Redes</dt><dd>Instagram y Facebook</dd></div><div><dt>Publicaciones</dt><dd>16 por mes: 10 posts o carruseles y 6 reels</dd></div><div><dt>Anuncios</dt><dd>Campañas en Meta Ads y Google Ads</dd></div><div><dt>WhatsApp</dt><dd>WhatsApp Business API oficial, con número verificado</dd></div><div><dt>Envíos</dt><dd>Campañas masivas y recordatorios</dd></div><div><dt>Atención</dt><dd>Respuestas automáticas y derivación a tu equipo</dd></div></dl>
    </article>
   </div>
   <div class="addon">
@@ -261,9 +273,10 @@ ul.check li{padding-left:26px;position:relative}ul.check li::before{content:"";p
    <div style="display:grid;gap:4px"><h3 style="font-size:22px">Sumá envíos de WhatsApp a Grano o Calor</h3><p>Campañas por WhatsApp Business API oficial y certificada, sin riesgo de que te bloqueen el número.</p></div></div>
    <a class="btn" href="#contacto" data-plan="Adicional WhatsApp" data-track="plan_click" data-where="adicional_whatsapp" style="background:var(--crema)">Consultá el adicional</a>
   </div>
-  <p class="note">La inversión en anuncios y el costo de los mensajes de WhatsApp se pagan aparte, directo a cada plataforma.</p>
+  <p class="note">¿Necesitás más publicaciones, otra red o algo distinto? Armamos el plan a tu medida.</p>
   <div class="custom">
    <h3 class="t">Servicios a medida</h3>
+   <p>Proyectos que presupuestamos según tu negocio.</p>
    <div class="grid">
     <article class="card"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><h4 style="font-size:24px">Captación B2B</h4><p style="color:var(--suave)">Para empresas que le venden a otras empresas: agro, energía, minería, industria y servicios profesionales.</p><ul class="check"><li>Empresas y decisores que encajan con tu cliente ideal</li><li>Secuencias de email y LinkedIn para abrir reuniones</li><li>CRM ordenado para el seguimiento de tu equipo de ventas</li></ul><a class="btn" href="#contacto" data-plan="Captación B2B" data-track="plan_click" data-where="b2b">Pedí un presupuesto</a></article>
     <article class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></svg></span><h4 style="font-size:24px">Consultoría</h4><p style="color:var(--suave)">Para resolver algo puntual con alguien que ya lo hizo muchas veces.</p><ul class="check"><li>Diagnóstico de marketing y plan de acción a 90 días</li><li>Implementación de HubSpot u otro CRM</li><li>Auditoría de campañas, embudos y automatizaciones</li><li>Capacitación para tu equipo</li></ul><a class="btn" href="#contacto" data-plan="Consultoría" data-track="plan_click" data-where="consultoria">Pedí un presupuesto</a></article>
@@ -286,7 +299,7 @@ ul.check li{padding-left:26px;position:relative}ul.check li::before{content:"";p
   <div class="txt">
    <p class="eyebrow">Quién está detrás</p>
    <h2 class="h2">Hola, soy Fede.</h2>
-   <p>Hace más de 10 años que hago growth marketing: email y automatización, HubSpot, Meta y Google Ads, captación de clientes B2B y contenido para redes. Hoy trabajo para una empresa de software de Estados Unidos y para marcas de Mendoza.</p>
+   <p>Hace más de 10 años que hago growth marketing: email y automatización, HubSpot, Meta y Google Ads, captación de clientes B2B y contenido para redes. Hoy lidero el marketing de una empresa de software y de marcas de Mendoza.</p>
    <p>Armé Pororó para que una pyme tenga lo que tienen las empresas grandes: alguien que piense su marketing y se haga cargo de los resultados.</p>
   </div>
  </div>
@@ -466,11 +479,11 @@ document.getElementById('servGrid').innerHTML = serv.map(s => `
 /* ===== Preguntas ===== */
 const faqs = [
   ['¿Qué es un gerente de marketing de alquiler?', 'Es tener a alguien que piense y haga todo tu marketing como si fuera parte de tu empresa, sin el costo de sumar un gerente al equipo.'],
-  ['¿Trabajan solo con empresas de Mendoza?', 'No. Estamos en Mendoza y nos encanta trabajar cara a cara, pero atendemos negocios de todo el país y negocios hispanos en Estados Unidos.'],
+  ['¿Trabajan solo con empresas de Mendoza?', 'No. Estamos en Mendoza y nos encanta trabajar cara a cara, pero trabajamos con negocios de todo el país, por videollamada.'],
   ['¿Cómo usan la inteligencia artificial?', 'La usamos para producir más rápido: textos, piezas y análisis. Cada entrega la revisa y la firma una persona, y la estrategia la pensamos nosotros.'],
   ['¿Qué es WhatsApp Business API?', 'Es la versión oficial de WhatsApp para empresas, con número verificado. Permite enviar campañas a muchos contactos y automatizar respuestas sin riesgo de que te bloqueen, como pasa con los envíos desde un celular.'],
   ['¿Cómo miden los resultados?', 'Con lo que importa para tu negocio: consultas, ventas y cuánto te cuesta cada cliente. Te lo mostramos todos los meses en un informe simple.'],
-  ['¿Cuánto cuesta trabajar con Pororó?', 'Grano y Calor tienen precio fijo por mes. Pororó, captación B2B y consultoría se presupuestan según tu negocio. La inversión en anuncios y en mensajes de WhatsApp va aparte. La primera charla es sin cargo.']
+  ['¿Cuánto cuesta trabajar con Pororó?', 'Grano y Calor tienen precio fijo por mes, en pesos. Pororó, captación B2B y consultoría se cotizan según tu negocio. La inversión en anuncios y en mensajes de WhatsApp va aparte. La primera charla es sin cargo.']
 ];
 document.getElementById('faqList').innerHTML = faqs.map((f, i) => `<details ${i ? '' : 'open'}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
 document.getElementById('faqList').addEventListener('toggle', e => { if (e.target.open) track('faq_open', { pregunta: e.target.querySelector('summary').textContent }); }, true);
