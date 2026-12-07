@@ -257,18 +257,18 @@ ul.check li{padding-left:26px;position:relative}ul.check li::before{content:"";p
   <div class="incl" aria-label="Todos los planes incluyen"><span>Estrategia y calendario mensual</span><span>Diseño y textos con tu marca</span><span>Informe de resultados</span><span>Reunión mensual</span></div>
   <div class="plans">
    <article class="plan">
-    <div class="top-row"><p class="kind">Redes + anuncios</p></div><h3>Grano</h3>
+    <div class="top-row"><p class="kind">Redes + anuncios</p></div><h3>Pororó dulce</h3>
     <p class="desc">Para marcas que quieren estar bien en redes y empezar a vender con anuncios.</p>
     <p class="price">$450.000 <span class="per">por mes</span></p>
-    <div class="btns"><a class="btn" href="#contacto" data-plan="Grano" data-track="plan_click" data-where="grano">Empezar con Grano</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_grano">Consultar por WhatsApp</a></div>
+    <div class="btns"><a class="btn" href="#contacto" data-plan="Pororó dulce" data-track="plan_click" data-where="grano">Quiero este plan</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_grano">Consultar por WhatsApp</a></div>
     <dl class="spec"><div><dt>Redes</dt><dd>Instagram, TikTok y LinkedIn, a elección según lo que necesite tu negocio</dd></div><div><dt>Publicaciones</dt><dd>12 por mes: 8 posts o carruseles y 4 reels</dd></div><div><dt>Historias</dt><dd>3 por semana</dd></div><div><dt>Anuncios</dt><dd>Campañas en Meta Ads y Google Ads</dd></div><div><dt>Email</dt><dd class="no">No incluye</dd></div></dl>
     <a class="xtra" href="#contacto" data-plan="Adicional WhatsApp" data-track="plan_click" data-where="adicional_whatsapp_grano"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></span><b>Sumá envíos de WhatsApp</b><strong>+$70.000<small>por mes</small></strong><small class="d">Campañas y recordatorios con la API oficial de WhatsApp</small></a>
    </article>
    <article class="plan hot">
-    <div class="top-row"><p class="kind">Redes + anuncios + email</p><span class="tag" style="background:var(--maiz)">Ideal tiendas online</span></div><h3>Calor</h3>
+    <div class="top-row"><p class="kind">Redes + anuncios + email</p><span class="tag" style="background:var(--maiz)">Ideal tiendas online</span></div><h3>Pororó con Rocklets</h3>
     <p class="desc">Para tiendas online y marcas que quieren venderle más a quien ya las conoce.</p>
     <p class="price">$750.000 <span class="per">por mes</span></p>
-    <div class="btns"><a class="btn btn-p" href="#contacto" data-plan="Calor" data-track="plan_click" data-where="calor">Empezar con Calor</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_calor">Consultar por WhatsApp</a></div>
+    <div class="btns"><a class="btn btn-p" href="#contacto" data-plan="Pororó con Rocklets" data-track="plan_click" data-where="calor">Quiero este plan</a><a class="wa" href="#contacto" data-wa data-track="whatsapp_click" data-where="plan_calor">Consultar por WhatsApp</a></div>
     <dl class="spec"><div><dt>Redes</dt><dd>Instagram, TikTok y LinkedIn, a elección según lo que necesite tu negocio</dd></div><div><dt>Publicaciones</dt><dd>16 por mes: 10 posts o carruseles y 6 reels</dd></div><div><dt>Historias</dt><dd>4 por semana</dd></div><div><dt>Anuncios</dt><dd>Campañas en Meta Ads y Google Ads</dd></div><div><dt>Email</dt><dd>4 envíos por mes y automatizaciones: bienvenida, carrito abandonado y recompra</dd></div></dl>
     <a class="xtra" href="#contacto" data-plan="Adicional WhatsApp" data-track="plan_click" data-where="adicional_whatsapp_calor"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></span><b>Sumá envíos de WhatsApp</b><strong>+$70.000<small>por mes</small></strong><small class="d">Campañas y recordatorios con la API oficial de WhatsApp</small></a>
    </article>
@@ -351,7 +351,7 @@ textarea{min-height:110px;resize:vertical}
     </div>
     <label>WhatsApp o email<input name="contacto" id="f-contacto" required></label>
     <label>¿Qué te interesa?<select name="interes" id="f-interes">
-     <option>Todavía no sé, quiero asesoramiento</option><option>Grano</option><option>Calor</option><option>Adicional WhatsApp</option><option>Proyecto puntual</option>
+     <option>Todavía no sé, quiero asesoramiento</option><option>Pororó dulce</option><option>Pororó con Rocklets</option><option>Adicional WhatsApp</option><option>Proyecto puntual</option>
     </select></label>
     <label>¿Qué te gustaría vender más?<textarea name="mensaje" id="f-mensaje"></textarea></label>
     <button class="btn btn-p" type="submit" style="justify-self:start">Quiero mi diagnóstico</button>
@@ -477,7 +477,7 @@ const faqs = [
   ['¿Cómo usan la inteligencia artificial?', 'La usamos para producir más rápido: textos, piezas y análisis. Cada entrega la revisa y la firma una persona, y la estrategia la pensamos nosotros.'],
   ['¿Qué es WhatsApp Business API?', 'Es la versión oficial de WhatsApp para empresas, con número verificado. Permite enviar campañas a muchos contactos y automatizar respuestas con mucho menos riesgo de bloqueo que mandando desde un celular.'],
   ['¿Cómo miden los resultados?', 'Con lo que importa para tu negocio: consultas, ventas y cuánto te cuesta cada cliente. Te lo mostramos todos los meses en un informe simple.'],
-  ['¿Cuánto cuesta trabajar con Pororó?', 'Grano y Calor tienen precio fijo por mes, en pesos. Los proyectos puntuales (captación B2B, CRM, WhatsApp, sitio web o consultoría) se cotizan según tu negocio. La inversión en anuncios y en mensajes de WhatsApp va aparte. La primera charla es sin cargo.']
+  ['¿Cuánto cuesta trabajar con Pororó?', 'Pororó dulce y Pororó con Rocklets tienen precio fijo por mes, en pesos. Los proyectos puntuales (captación B2B, CRM, WhatsApp, sitio web o consultoría) se cotizan según tu negocio. La inversión en anuncios y en mensajes de WhatsApp va aparte. La primera charla es sin cargo.']
 ];
 document.getElementById('faqList').innerHTML = faqs.map((f, i) => `<details ${i ? '' : 'open'}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
 document.getElementById('faqList').addEventListener('toggle', e => { if (e.target.open) track('faq_open', { pregunta: e.target.querySelector('summary').textContent }); }, true);
